@@ -13,7 +13,7 @@ Ce projet a pour but de mettre en place un solution permettant de compter le nom
  - Analyse des résultats obtenus 
  
 ### Could have
- - Ajout de fonctions tel que dilatation, érosion, ouverture et fermeture avant l’inférence.
+ - Comparaison avec une méthode plus classique du traitement d'image.
 
 ### Won't have
  - Comparaison avec un autre modèle tel que CNN
